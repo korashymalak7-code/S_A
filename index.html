@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="icon" href="./Images/Logo_Hospital.jpeg" type="image/png">
+  <link rel="stylesheet" href="./css/Fonts.css" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/navbar.css" />
+  <link rel="stylesheet" href="./css/index.css" />
+</head>
+
+<body>
+  <!-- Nav Bar -->
+  <div>
+    <div>
+      <div>
+        <nav>
+          <div class="name-hospital">
+            <img src="./Images/Logo_Hospital.jpeg" alt="Hospital Logo" />
+            <h2>MediCare</h2>
+          </div>
+          <div class="nav-links">
+            <ul>
+              <li><a href="./index.html" class="line-page-nav">Home</a></li>
+              <li><a href="./Clinic.html">Specialties</a></li>
+              <li><a href="./Doctors_page.html">Doctors</a></li>
+              <li><a href="./Booking.html">Booking</a></li>
+              <li>
+                <i class="fa-solid fa-bars" id="iconNav"></i>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <!-- Drop Dawn Div For Nav Bar -->
+    <div class="drop-nav" id="navMenu">
+      <ul>
+        <li><a href="./doctor_dash.html">Doctors</a></li>
+        <li><a href="./admin_dash.html">Admin</a></li>
+        <li>
+          <div id="logIn">
+            <a href="./Login.html">Login</a><span> / </span><a href="./signup.html">Sign Up</a>
+          </div>
+          <a href="" style="display: none" id="logOut" onclick="logout()">Log Out</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <!-- End Nav Bar -->
+
+  <!-- Header -->
+  <header>
+    <div class="header-content">
+      <div class="part">
+        <h1>Welcome To MediCare</h1>
+      </div>
+      <br />
+      <div class="part">
+        <p>
+          Your New Destination For Smart, Caring, And Modern Healthcare! Our
+          Team Is Here To Support You With Advanced Treatment And a Warm,
+          Friendly Atmosphere. <br /><br />
+          We’re not Just a Clinic – We’re a New Way Of Healing. Welcome
+          Aboard!
+        </p>
+      </div>
+      <br /><br />
+      <div class="part">
+        <a href="./Booking.html" class="btn">Book Now</a>
+      </div>
+    </div>
+    <div class="header-image">
+      <img src="./Images/Home_dostors.svg" alt="Hospital Image" />
+    </div>
+  </header>
+  <!-- End Header -->
+
+  <!-- Section -->
+  <section id="Our-Services">
+    <div class="container">
+      <div class="section-service">
+        <h2>We Offer Different Services To Improve Your Health</h2>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <div class="information-card">
+            <h3>Heart Surgery</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Heart surgery is performed to treat problems like blocked
+              arteries, heart defects, or valve issues. It helps improve heart
+              function and save patients' lives.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-tooth"></i>
+          </div>
+          <div class="information-card">
+            <h3>Teeth Whitening</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Teeth whitening is a cosmetic dental procedure that lightens the
+              color of teeth. It helps remove stains and improves the
+              appearance of the smile.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-droplet"></i>
+          </div>
+          <div class="information-card">
+            <h3>Blood Transfusion</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Blood transfusion is a medical procedure used to replace lost or
+              missing blood. It helps treat patients with severe bleeding,
+              anemia, or during surgery.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-ear-listen"></i>
+          </div>
+          <div class="information-card">
+            <h3>Ear Treatment</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Otology is the branch of medicine that deals with ear disorders.
+              It includes the treatment of hearing loss, infections, and
+              balance problems.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card"><i class="fa-solid fa-eye"></i></div>
+          <div class="information-card">
+            <h3>Vision Problem</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Ophthalmology is the medical field that focuses on eye and
+              vision problems. Ophthalmologists treat conditions like
+              cataracts, glaucoma, and vision loss.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-user-nurse"></i>
+          </div>
+          <div class="information-card">
+            <h3>Nursing</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Nursing is a healthcare profession focused on caring for
+              patients and supporting their recovery. Nurses play a vital role
+              in monitoring health, giving medications, and providing
+              emotional support.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="information-card">
+            <h3>Brain and Nerves</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Neurology is the medical specialty that focuses on the brain,
+              spinal cord, and nerves. Neurologists treat conditions like
+              epilepsy, stroke, and multiple sclerosis.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-lungs-virus"></i>
+          </div>
+          <div class="information-card">
+            <h3>Chest Diseases</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Pulmonology is the medical field that deals with lung and
+              respiratory system diseases. Pulmonologists treat conditions
+              like asthma, COPD, and lung infections.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="part">
+        <div class="card">
+          <div class="information-card">
+            <i class="fa-solid fa-house-chimney-medical"></i>
+          </div>
+          <div class="information-card">
+            <h3>Pharmacy</h3>
+          </div>
+          <div class="information-card">
+            <p>
+              Pharmacy is the science of preparing and dispensing medications.
+              Pharmacists ensure safe and effective use of drugs to improve
+              patient health.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Section -->
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer">
+        <div class="part">
+          <div class="slide">
+            <img src="./Images/Logo_Hospital.jpeg" alt="" />
+            <h2>MediCare</h2>
+          </div>
+          <div class="line"></div>
+          <div class="slide">
+            <p>
+              MediCare is dedicated to providing exceptional healthcare
+              services with a focus on patient well-being and advanced medical
+              practices.
+            </p>
+          </div>
+          <div class="slide">
+            <p>
+              <i class="fa-solid fa-location-dot"></i> Nile Corniche, Al Eini,
+              El Sayeda Zeinab, Cairo Governorate
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+  <script src="./SignUp.js"></script>
+  <script src="./function.js"></script>
+</body>
+
+</html>

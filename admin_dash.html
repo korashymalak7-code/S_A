@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2 class="logo">MedCare</h2>
+
+        <nav>
+          <a href="./admin_dash.html" class="active">Dashboard</a>
+          <a href="./mange_doctors.html">Doctors</a>
+          <a href="./mange_pationts.html">Patients</a>
+          <a href="./manage-appointments.html">Appointments</a>
+        </nav>
+
+        <a href="./index.html" class="logout">Logout</a>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <header class="page-header">
+          <div>
+            <h1>Dashboard</h1>
+            <p>Welcome to your admin dashboard.</p>
+          </div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats-grid">
+          <div class="stat-card">
+            <p>Total Doctors</p>
+            <h2>25</h2>
+          </div>
+
+          <div class="stat-card">
+            <p>Total Patients</p>
+            <h2>150</h2>
+          </div>
+
+          <div class="stat-card">
+            <p>Appointments</p>
+            <h2>48</h2>
+          </div>
+
+          <div class="stat-card">
+            <p>Pending Appointments</p>
+            <h2>12</h2>
+          </div>
+        </section>
+
+        <!-- Recent Appointments -->
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Recent Appointments</h2>
+            <a href="manage-appointments.html">View All</a>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Patient</th>
+                <th>Doctor</th>
+                <th>Date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>#301</td>
+                <td>Layla Mahmoud</td>
+                <td>Dr. Karim El-Sayed</td>
+                <td>2026-12-08</td>
+                <td>Scheduled</td>
+              </tr>
+
+              <tr>
+                <td>#302</td>
+                <td>Youssef Ibrahim</td>
+                <td>Dr. Salma Hassan</td>
+                <td>2026-12-08</td>
+                <td>Scheduled</td>
+              </tr>
+
+              <tr>
+                <td>#303</td>
+                <td>Mariam Adel</td>
+                <td>Dr. Omar Abdelrahman</td>
+                <td>2026-12-08</td>
+                <td>Rescheduled</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

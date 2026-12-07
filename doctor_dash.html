@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediCare</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="icon" href="./Images/Logo_Hospital.jpeg" type="image/png" />
+    <link rel="stylesheet" href="./css/Fonts.css" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/navbar.css" />
+    <link rel="stylesheet" href="./css/doctor_dash.css" />
+  </head>
+
+  <body>
+    <div>
+    <div>
+      <div>
+        <nav>
+          <div class="name-hospital">
+            <img src="./Images/Logo_Hospital.jpeg" alt="Hospital Logo" />
+            <h2>MediCare</h2>
+          </div>
+          <div class="nav-links">
+            <ul>
+              <li><a href="./index.html" class="line-page-nav">Home</a></li>
+              <li><a href="./Clinic.html">Specialties</a></li>
+              <li><a href="./Doctors_page.html">Doctors</a></li>
+              <li><a href="./Booking.html">Booking</a></li>
+              <li>
+                <i class="fa-solid fa-bars" id="iconNav"></i>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+    <!-- Drop Dawn Div For Nav Bar -->
+    <div class="drop-nav" id="navMenu">
+      <ul>
+        <li><a href="./doctor_dash.html">Doctors</a></li>
+        <li><a href="./admin_dash.html">Admin</a></li>
+        <li>
+          <div id="logIn">
+            <a href="./Login.html">Login</a><span> / </span><a href="./signup.html">Sign Up</a>
+          </div>
+          <a href="" style="display: none" id="logOut" onclick="logout()">Log Out</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+
+    <div class="dashboard">
+      <!-- Header -->
+      <header class="header">
+        <div>
+          <h1>Doctor Dashboard</h1>
+          <p>Manage your schedule and appointments</p>
+        </div>
+
+        <div class="doctor-icon"><i class="fa-solid fa-plus"></i></div>
+      </header>
+
+      <!-- Statistics -->
+      <section class="statistics">
+        <div class="stat-card blue">
+          <div class="stat-icon"><i class="fa-solid fa-calendar-days"></i></div>
+          <div>
+            <p>Total Appointments</p>
+            <h2>4</h2>
+          </div>
+        </div>
+
+        <div class="stat-card orange">
+          <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <p>Scheduled</p>
+            <h2>2</h2>
+          </div>
+        </div>
+
+        <div class="stat-card green">
+          <div class="stat-icon"><i class="fa-solid fa-check"></i></div>
+          <div>
+            <p>Completed</p>
+            <h2>1</h2>
+          </div>
+        </div>
+
+        <div class="stat-card red">
+          <div class="stat-icon"><i class="fa-solid fa-x"></i></div>
+          <div>
+            <p>Cancelled</p>
+            <h2>1</h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- Availability -->
+      <section class="section availability">
+        <div class="section-heading">
+          <span class="heading-icon"><i class="fa-solid fa-clock"></i></span>
+          <h2>Set Availability Hours</h2>
+        </div>
+
+        <div class="availability-form">
+          <div class="input-group">
+            <label for="from">From</label>
+            <input type="time" id="from" />
+          </div>
+
+          <div class="input-group">
+            <label for="to">To</label>
+            <input type="time" id="to" />
+          </div>
+
+          <button class="save-btn">Save Availability</button>
+        </div>
+
+        <p class="availability-message">No availability selected.</p>
+      </section>
+
+      <!-- Schedule -->
+      <section class="section schedule">
+        <div class="section-heading">
+          <span class="heading-icon"><i class="fa-solid fa-calendar-days"></i></span>
+          <h2>Today's Schedule</h2>
+        </div>
+
+        <div class="appointments">
+          <!-- Appointment 1 -->
+          <div class="appointment">
+            <div class="appointment-time">
+              <h3>9:00 AM</h3>
+              <span>30 min</span>
+            </div>
+
+            <div class="appointment-details">
+              <div class="appointment-info">
+                <h3>Layla Hassan</h3>
+
+                <span class="status completed">
+                  <span class="dot"></span>
+                  Completed
+                </span>
+
+                <span class="meeting-type"> In-Person </span>
+              </div>
+
+              <p>Follow-Up · Hypertension medication review & BP check</p>
+            </div>
+          </div>
+
+          <!-- Appointment 2 -->
+          <div class="appointment">
+            <div class="appointment-time">
+              <h3>9:30 AM</h3>
+              <span>30 min</span>
+            </div>
+
+            <div class="appointment-details">
+              <div class="appointment-info">
+                <h3>Omar Abdelrahman</h3>
+
+                <span class="status completed">
+                  <span class="dot"></span>
+                  Completed
+                </span>
+
+                <span class="meeting-type"> In-Person </span>
+              </div>
+
+              <p>Lab Review · HbA1c and lipid panel results discussion</p>
+            </div>
+          </div>
+
+          <!-- Appointment 3 -->
+          <div class="appointment">
+            <div class="appointment-time">
+              <h3>10:00 AM</h3>
+              <span>45 min</span>
+            </div>
+
+            <div class="appointment-details">
+              <div class="appointment-info">
+                <h3>Ahmed Mohamed</h3>
+
+                <span class="status scheduled">
+                  <span class="dot"></span>
+                  Scheduled
+                </span>
+
+                <span class="meeting-type online"> Online </span>
+              </div>
+
+              <p>General Consultation · Regular health checkup</p>
+            </div>
+          </div>
+
+          <!-- Appointment 4 -->
+          <div class="appointment">
+            <div class="appointment-time">
+              <h3>11:00 AM</h3>
+              <span>30 min</span>
+            </div>
+
+            <div class="appointment-details">
+              <div class="appointment-info">
+                <h3>Sarah Ali</h3>
+
+                <span class="status cancelled">
+                  <span class="dot"></span>
+                  Cancelled
+                </span>
+
+                <span class="meeting-type"> In-Person </span>
+              </div>
+
+              <p>Follow-Up · General medical consultation</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer">
+        <div class="part">
+          <div class="slide">
+            <img src="./Images/Logo_Hospital.jpeg" alt="" />
+            <h2>MediCare</h2>
+          </div>
+          <div class="line"></div>
+          <div class="slide">
+            <p>
+              MediCare is dedicated to providing exceptional healthcare
+              services with a focus on patient well-being and advanced medical
+              practices.
+            </p>
+          </div>
+          <div class="slide">
+            <p>
+              <i class="fa-solid fa-location-dot"></i> Nile Corniche, Al Eini,
+              El Sayeda Zeinab, Cairo Governorate
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer -->
+   
+    <script src="./SignUp.js"></script>
+  <script src="./function.js"></script>
+  </body>
+</html>

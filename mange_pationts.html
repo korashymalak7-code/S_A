@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Patients</title>
+
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2 class="logo">MedCare</h2>
+
+        <nav>
+          <a href="./admin_dash.html" class="active">Dashboard</a>
+          <a href="./mange_doctors.html">Doctors</a>
+          <a href="./mange_pationts.html">Patients</a>
+          <a href="./manage-appointments.html">Appointments</a>
+        </nav>
+
+        <a href="./index.html" class="logout">Logout</a>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <header class="page-header">
+          <div>
+            <h1>Manage Patients</h1>
+            <p>View, update and manage patient information.</p>
+          </div>
+        </header>
+
+        <!-- Search and Filter -->
+        <section class="toolbar">
+          <input
+            type="search"
+            placeholder="Search by name, email, phone or address..."
+          />
+
+          <select>
+            <option>All Genders</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </section>
+
+        <!-- Patients Table -->
+        <section class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Patient</th>
+                <th>Date of Birth</th>
+                <th>Gender</th>
+                <th>Phone & Email</th>
+                <th>Address</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>#201</td>
+                <td>Layla Mahmoud</td>
+                <td>1992-05-14</td>
+                <td>Female</td>
+                <td>
+                  <div>+20 100 112 2334</div>
+                  <small>layla.mahmoud@example.com</small>
+                </td>
+                <td>New Cairo, Cairo</td>
+                <td>
+                  <a href="#edit-patient" class="action-btn green"> Update </a>
+
+                  <a href="#remove-patient" class="action-btn red"> Remove </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#202</td>
+                <td>Youssef Ibrahim</td>
+                <td>1985-11-02</td>
+                <td>Male</td>
+                <td>
+                  <div>+20 109 887 6655</div>
+                  <small>youssef.ibrahim@example.com</small>
+                </td>
+                <td>Nasr City, Cairo</td>
+                <td>
+                  <a href="#edit-patient" class="action-btn green"> Update </a>
+
+                  <a href="#remove-patient" class="action-btn red"> Remove </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#203</td>
+                <td>Mariam Adel</td>
+                <td>1998-03-27</td>
+                <td>Female</td>
+                <td>
+                  <div>+20 114 332 1199</div>
+                  <small>mariam.adel@example.com</small>
+                </td>
+                <td>Maadi, Cairo</td>
+                <td>
+                  <a href="#edit-patient" class="action-btn green"> Update </a>
+
+                  <a href="#remove-patient" class="action-btn red"> Remove </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#204</td>
+                <td>Tarek Fouad</td>
+                <td>1976-08-19</td>
+                <td>Male</td>
+                <td>
+                  <div>+20 127 554 3321</div>
+                  <small>tarek.fouad@example.com</small>
+                </td>
+                <td>Zamalek, Cairo</td>
+                <td>
+                  <a href="#edit-patient" class="action-btn green"> Update </a>
+
+                  <a href="#remove-patient" class="action-btn red"> Remove </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#205</td>
+                <td>Nourhan Sherif</td>
+                <td>2001-12-09</td>
+                <td>Female</td>
+                <td>
+                  <div>+20 102 667 8890</div>
+                  <small>nourhan.sherif@example.com</small>
+                </td>
+                <td>Heliopolis, Cairo</td>
+                <td>
+                  <a href="#edit-patient" class="action-btn green"> Update </a>
+
+                  <a href="#remove-patient" class="action-btn red"> Remove </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

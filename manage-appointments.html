@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Appointments</title>
+
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2 class="logo">MedCare</h2>
+
+        <nav>
+          <a href="./admin_dash.html" class="active">Dashboard</a>
+          <a href="./mange_doctors.html">Doctors</a>
+          <a href="./mange_pationts.html">Patients</a>
+          <a href="./manage-appointments.html">Appointments</a>
+        </nav>
+
+        <a href="./index.html" class="logout">Logout</a>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <header class="page-header">
+          <div>
+            <h1>Manage Appointments</h1>
+            <p>View appointments, reschedule and cancel appointments.</p>
+          </div>
+        </header>
+
+        <!-- Search and Filter -->
+        <section class="toolbar">
+          <input
+            type="search"
+            placeholder="Search by appointment ID, patient, or doctor..."
+          />
+
+          <select>
+            <option>All Statuses</option>
+            <option>Scheduled</option>
+            <option>Rescheduled</option>
+            <option>Completed</option>
+            <option>Cancelled</option>
+          </select>
+        </section>
+
+        <!-- Appointments Table -->
+        <section class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Appt ID</th>
+                <th>Patient</th>
+                <th>Doctor</th>
+                <th>Slot & Time</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>#301</td>
+
+                <td>
+                  <strong>Layla Mahmoud</strong>
+                  <small>Annual cardiac check-up</small>
+                </td>
+
+                <td>
+                  <strong>Dr. Karim El-Sayed</strong>
+                  <small>Cardiology</small>
+                </td>
+
+                <td>
+                  <div>2026-12-08 · 09:30 AM</div>
+                  <small>Slot #11</small>
+                </td>
+
+                <td>
+                  <span class="status scheduled"> Scheduled </span>
+                </td>
+
+                <td>
+                  <a href="#reschedule" class="action-btn blue"> Reschedule </a>
+
+                  <a href="#cancel" class="action-btn red"> Cancel </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#302</td>
+
+                <td>
+                  <strong>Youssef Ibrahim</strong>
+                  <small>Pediatric vaccination follow-up</small>
+                </td>
+
+                <td>
+                  <strong>Dr. Salma Hassan</strong>
+                  <small>Pediatrics</small>
+                </td>
+
+                <td>
+                  <div>2026-12-08 · 10:00 AM</div>
+                  <small>Slot #14</small>
+                </td>
+
+                <td>
+                  <span class="status scheduled"> Scheduled </span>
+                </td>
+
+                <td>
+                  <a href="#reschedule" class="action-btn blue"> Reschedule </a>
+
+                  <a href="#cancel" class="action-btn red"> Cancel </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#303</td>
+
+                <td>
+                  <strong>Mariam Adel</strong>
+                  <small>Knee physiotherapy review</small>
+                </td>
+
+                <td>
+                  <strong>Dr. Omar Abdelrahman</strong>
+                  <small>Orthopedics</small>
+                </td>
+
+                <td>
+                  <div>2026-12-08 · 01:00 PM</div>
+                  <small>Slot #16</small>
+                </td>
+
+                <td>
+                  <span class="status rescheduled"> Rescheduled </span>
+                </td>
+
+                <td>
+                  <a href="#reschedule" class="action-btn blue"> Reschedule </a>
+
+                  <a href="#cancel" class="action-btn red"> Cancel </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#304</td>
+
+                <td>
+                  <strong>Tarek Fouad</strong>
+                  <small>Dermatology consultation</small>
+                </td>
+
+                <td>
+                  <strong>Dr. Yasmin Tarek</strong>
+                  <small>Dermatology</small>
+                </td>
+
+                <td>
+                  <div>2026-12-09 · 11:30 AM</div>
+                  <small>Slot #18</small>
+                </td>
+
+                <td>
+                  <span class="status completed"> Completed </span>
+                </td>
+
+                <td>
+                  <span class="no-actions">No actions</span>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#305</td>
+
+                <td>
+                  <strong>Nourhan Sherif</strong>
+                  <small>Migraine assessment</small>
+                </td>
+
+                <td>
+                  <strong>Dr. Hisham Nabil</strong>
+                  <small>Neurology</small>
+                </td>
+
+                <td>
+                  <div>2026-12-09 · 09:00 AM</div>
+                  <small>Slot #20</small>
+                </td>
+
+                <td>
+                  <span class="status cancelled"> Cancelled </span>
+                </td>
+
+                <td>
+                  <span class="no-actions">No actions</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

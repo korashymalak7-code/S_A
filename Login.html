@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="icon" href="./Images/Logo_Hospital.jpeg" type="image/png">
+  <link rel="stylesheet" href="./css/Fonts.css" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/navbar.css" />
+  <link rel="stylesheet" href="./css/Login.css" />
+</head>
+
+<body>
+  <!-- Nav Bar -->
+  <div>
+    <div>
+      <div>
+        <nav>
+          <div class="name-hospital">
+            <img src="./Images/Logo_Hospital.jpeg" alt="Hospital Logo" />
+            <h2>MediCare</h2>
+          </div>
+          <div class="nav-links">
+            <ul>
+              <li><a href="./index.html" class="line-page-nav">Home</a></li>
+              <li><a href="./Clinic.html">Specialties</a></li>
+              <li><a href="./Doctors_page.html">Doctors</a></li>
+              <li><a href="./Booking.html">Booking</a></li>
+              <li>
+                <div id="logIn">
+                  <a href="./Login.html">Login</a><span> / </span><a href="./signup.html">Sign Up</a>
+                </div>
+                <a href="" style="display: none" id="logOut" onclick="logout()">Log Out</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <!-- End Nav Bar -->
+
+  <!-- Sign In Section -->
+
+  <!-- <section></section> -->
+
+  <section>
+    <div class="container">
+      <div class="image-container">
+        <img src="./Images/myphoto1.png" alt=" signin-img" />
+      </div>
+      <div class="form-container" id="LogBackground">
+        <div class="part">
+          <h1>Login</h1>
+        </div>
+        <div class="part">
+          <form id="loginForm">
+            <div class="form">
+              <label for="SignInEmail">Email:</label>
+              <input type="email" placeholder="Enter your email" required id="SignInEmail" autocomplete="off" />
+            </div>
+            <div class="form">
+              <label for="SignInPassword">Password:</label>
+              <input type="password" placeholder="Enter your password" required id="SignInPassword"
+                autocomplete="off" />
+            </div>
+            <p>Don't have an account? <a href="./signup.html">Sign Up</a></p>
+            <input type="submit" value="Sign In" />
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- End Sign In Section -->
+
+  <script src="./SignUp.js"></script>
+  <script src="./function.js"></script>
+</body>
+
+</html>
